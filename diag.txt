@@ -1,0 +1,21 @@
+== robots.txt
+User-agent: *
+Disallow: /search
+Allow: /
+Sitemap: https://tcnops.blogspot.com/sitemap.xml
+== headers (home)
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+expires: Mon, 30 Nov 2026 14:03:44 GMT
+date: Mon, 30 Nov 2026 14:03:44 GMT
+cache-control: private, max-age=0
+last-modified: Mon, 30 Nov 2026 12:21:30 GMT
+etag: W/"9bd5714622d75b9b2e9a1bb85dd3ec469d37ad303b0007e404251097c5c8c3f5"
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+content-length: 0
+server: GSE
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+== robots meta (Googlebot)
+<meta content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' name='robots'/>

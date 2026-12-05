@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-30 14:03 UTC",
+ "results": {
+  "home-desktop": {
+   "url": "https://tcnops.blogspot.com/",
+   "scores": {
+    "performance": 93,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP": "1.4 ثانية",
+    "CLS": "0",
+    "TBT": "0 مللي ثانية",
+    "FCP": "1.1 ثانية",
+    "Speed Index": "1.1 ثانية"
+   },
+   "opportunities": [
+    {
+     "id": "unminified-javascript",
+     "title": "تصغير JavaScript",
+     "saving": "التوفير المقدَّر: 3 كيبيبايت"
+    },
+    {
+     "id": "unused-javascript",
+     "title": "الحدّ من محتوى JavaScript غير المستخدَم",
+     "saving": "التوفير المقدَّر: 39 كيبيبايت"
+    }
+   ],
+   "crawl": "{\"type\": \"table\", \"headings\": [{\"key\": \"source\", \"valueType\": \"code\", \"label\": \"Blocking Directive Source\"}], \"items\": []}",
+   "nodes": {
+    "وقت تنفيذ JavaScript": [
+     "https://tcnops.blogspot.com/",
+     "Unattributable"
+    ],
+    "عنصر \"سرعة عرض أكبر جزء من المحتوى على الصفحة\"": [
+     null,
+     null
+    ],
+    "تم عرض أكبر صورة ظاهرة في الصفحة بسرعة مناسبة": [
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "استبعاد موارد حظر العرض": [],
+    "عرض الصور بتنسيقات الجيل القادم": [
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "الصور ذات الحجم المناسب": [
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img"
+    ],
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\"": [
+     null
+    ],
+    "تحسين عرض الصور": [
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@5264588d954f2ee8dbe043c402fe71998661551b/images/articles/johnson-hwang-congress-ask-nvidia-ai-supply-chain-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@a3c8386898595d88cd2b48d4eb72a1188f519867/images/articles/apple-restricts-siri-daily-ai-limit-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@20fb089e0c6ac7fb82514d5f16d8df5fb8242c28/images/articles/binance-founder-cybersecurity-breach-analysis-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@80acaf0d6daffad3363649ecb7b1503430fe8286/images/articles/huawei-convicted-stealing-us-trade-secrets-verdict-implicati-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@c473c19d1dcd8f0052ddd6bc2d80716f5d028c83/images/articles/cloud-one-breach-us-air-force-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@ac9e72ff65c65c9166650ed2369006be03f437c4/images/articles/openai-apple-trade-secrets-lawsuit-2-cover.jpg"
+    ],
+    "شجرة اعتمادية الشبكة": [
+     null,
+     null,
+     null
+    ]
+   },
+   "failed": [
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\""
+   ]
+  },
+  "home-mobile": {
+   "url": "https://tcnops.blogspot.com/?m=1",
+   "scores": {
+    "performance": 78,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP": "4.6 ثانية",
+    "CLS": "0",
+    "TBT": "0 مللي ثانية",
+    "FCP": "3.0 ثانية",
+    "Speed Index": "3.0 ثانية"
+   },
+   "opportunities": [
+    {
+     "id": "unminified-javascript",
+     "title": "تصغير JavaScript",
+     "saving": "التوفير المقدَّر: 3 كيبيبايت"
+    }
+   ],
+   "crawl": "{\"type\": \"table\", \"headings\": [{\"key\": \"source\", \"valueType\": \"code\", \"label\": \"Blocking Directive Source\"}], \"items\": []}",
+   "nodes": {
+    "تجنُب عمليات إعادة توجيه الصفحات المتعددة": [
+     "https://tcnops.blogspot.com/",
+     "https://tcnops.blogspot.com/?m=1"
+    ],
+    "وقت تنفيذ JavaScript": [
+     "https://tcnops.blogspot.com/?m=1",
+     "Unattributable"
+    ],
+    "عنصر \"سرعة عرض أكبر جزء من المحتوى على الصفحة\"": [
+     null,
+     null
+    ],
+    "تم عرض أكبر صورة ظاهرة في الصفحة بسرعة مناسبة": [
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "استبعاد موارد حظر العرض": [],
+    "الحدّ من محتوى JavaScript غير المستخدَم": [
+     "https://www.blogger.com/static/v1/widgets/3147741703-widgets.js"
+    ],
+    "عرض الصور بتنسيقات الجيل القادم": [
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "الصور ذات الحجم المناسب": [
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img"
+    ],
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\"": [
+     null
+    ],
+    "شجرة اعتمادية الشبكة": [
+     null,
+     null,
+     null
+    ]
+   },
+   "failed": [
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\""
+   ]
+  }
+ }
+}
