@@ -1,0 +1,25 @@
+version 0.19.0 (63)
+thread main
+device samsung SM-G996B · Android 15
+
+android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{87363e1 u0 com.sajed.articlestudio/.engine.GenerationService c:com.sajed.articlestudio}
+	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2495)
+	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2463)
+	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(ActivityThread.java:0)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2816)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:257)
+	at android.os.Looper.loop(Looper.java:342)
+	at android.app.ActivityThread.main(ActivityThread.java:9634)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2056)
+	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2000)
+	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:849)
+	at H2.h.a(SourceFile:573)
+	at H2.g.q(SourceFile:17)
+	at h3.a.k(SourceFile:8)
+	at B3.N.run(SourceFile:114)
+	at I3.a.run(SourceFile:117)
