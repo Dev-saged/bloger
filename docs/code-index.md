@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 30 ملفاً · 8151 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: قالب ساجد العبادلة محدث.xml 4540 · app.js 628 · style.css 532 · skeleton.xml 441 · comments.xml 439 · blog.xml 226 · repomap.py 146 · build.py 120
+> 30 ملفاً · 8156 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: قالب ساجد العبادلة محدث.xml 4540 · app.js 628 · style.css 532 · skeleton.xml 441 · comments.xml 439 · blog.xml 226 · repomap.py 151 · build.py 120
 
 ### ./
 - CLAUDE.md (16)
@@ -46,5 +46,5 @@
 - mockrender.py (110): Ctx, py_expr, ev, R, render
 - test.py (88): data
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
