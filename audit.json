@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-28 11:46 UTC",
+ "results": {
+  "home-desktop": {
+   "url": "https://tcnops.blogspot.com/",
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP": "1.2 ثانية",
+    "CLS": "0.009",
+    "TBT": "0 مللي ثانية",
+    "FCP": "1.0 ثانية",
+    "Speed Index": "1.0 ثانية"
+   },
+   "opportunities": [
+    {
+     "id": "unminified-javascript",
+     "title": "تصغير JavaScript",
+     "saving": "التوفير المقدَّر: 3 كيبيبايت"
+    }
+   ],
+   "crawl": "{\"type\": \"table\", \"headings\": [{\"key\": \"source\", \"valueType\": \"code\", \"label\": \"Blocking Directive Source\"}], \"items\": []}",
+   "nodes": {
+    "وقت تنفيذ JavaScript": [
+     "https://tcnops.blogspot.com/",
+     "Unattributable"
+    ],
+    "عنصر \"سرعة عرض أكبر جزء من المحتوى على الصفحة\"": [
+     null,
+     null
+    ],
+    "تم عرض أكبر صورة ظاهرة في الصفحة بسرعة مناسبة": [
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "استبعاد موارد حظر العرض": [],
+    "الحدّ من محتوى JavaScript غير المستخدَم": [
+     "https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"
+    ],
+    "عرض الصور بتنسيقات الجيل القادم": [
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "الصور ذات الحجم المناسب": [
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\"": [
+     null
+    ],
+    "تحسين عرض الصور": [
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@73e60c8def5164f140a0c126c1ae98d670571d4e/images/articles/china-launches-super-microscope-x-ray-trillion-times-sunligh-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@10e48f62d66df308ac40ca05da5d5d8fa966c536/images/articles/meta-smart-glasses-ban-netherlands-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@9ec8ed1fa4f007376d904c211ee50f3c27245218/images/articles/washington-ai-chip-export-restrictions-evade-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@631c5d7816b705a690104854796038f923f1bd7d/images/articles/gemini-subscription-access-error-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@b0b0cbc1082d48692f31afc92ad9c4ee60df75f4/images/articles/apple-ai-patch-critical-iphone-bug-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@d6fe86511ed38c28a314c8c16bf162d5a665c525/images/articles/samsung-data-leak-supplier-cover.jpg"
+    ],
+    "شجرة اعتمادية الشبكة": [
+     null,
+     null,
+     null
+    ]
+   },
+   "failed": [
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\""
+   ]
+  },
+  "home-mobile": {
+   "url": "https://tcnops.blogspot.com/?m=1",
+   "scores": {
+    "performance": 77,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP": "4.3 ثانية",
+    "CLS": "0",
+    "TBT": "0 مللي ثانية",
+    "FCP": "3.5 ثانية",
+    "Speed Index": "3.5 ثانية"
+   },
+   "opportunities": [
+    {
+     "id": "unminified-javascript",
+     "title": "تصغير JavaScript",
+     "saving": "التوفير المقدَّر: 3 كيبيبايت"
+    }
+   ],
+   "crawl": "{\"type\": \"table\", \"headings\": [{\"key\": \"source\", \"valueType\": \"code\", \"label\": \"Blocking Directive Source\"}], \"items\": []}",
+   "nodes": {
+    "تجنُب عمليات إعادة توجيه الصفحات المتعددة": [
+     "https://tcnops.blogspot.com/",
+     "https://tcnops.blogspot.com/?m=1"
+    ],
+    "وقت تنفيذ JavaScript": [
+     "https://tcnops.blogspot.com/?m=1",
+     "Unattributable"
+    ],
+    "عنصر \"سرعة عرض أكبر جزء من المحتوى على الصفحة\"": [
+     null,
+     null
+    ],
+    "تم عرض أكبر صورة ظاهرة في الصفحة بسرعة مناسبة": [
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "استبعاد موارد حظر العرض": [],
+    "الحدّ من محتوى JavaScript غير المستخدَم": [
+     "https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"
+    ],
+    "عرض الصور بتنسيقات الجيل القادم": [
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "الصور ذات الحجم المناسب": [
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "article.row > a > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img",
+     "section.bento > a.tile > div.thumb > img"
+    ],
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\"": [
+     null
+    ],
+    "شجرة اعتمادية الشبكة": [
+     null,
+     null,
+     null
+    ]
+   },
+   "failed": [
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\""
+   ]
+  },
+  "post-mobile": {
+   "url": "https://tcnops.blogspot.com/2026/12/blog-post_28.html?m=1",
+   "scores": {
+    "performance": 76,
+    "accessibility": 100,
+    "best-practices": 79,
+    "seo": 100
+   },
+   "metrics": {
+    "LCP": "4.5 ثانية",
+    "CLS": "0",
+    "TBT": "0 مللي ثانية",
+    "FCP": "3.5 ثانية",
+    "Speed Index": "3.5 ثانية"
+   },
+   "opportunities": [
+    {
+     "id": "unminified-javascript",
+     "title": "تصغير JavaScript",
+     "saving": "التوفير المقدَّر: 3 كيبيبايت"
+    }
+   ],
+   "crawl": "{\"type\": \"table\", \"headings\": [{\"key\": \"source\", \"valueType\": \"code\", \"label\": \"Blocking Directive Source\"}], \"items\": []}",
+   "nodes": {
+    "تجنُب عمليات إعادة توجيه الصفحات المتعددة": [
+     "https://tcnops.blogspot.com/2026/12/blog-post_28.html",
+     "https://tcnops.blogspot.com/2026/12/blog-post_28.html?m=1"
+    ],
+    "هذه الصفحة تستخدم ملفات تعريف ارتباط تابعة لجهات خارجية": [
+     "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LfBwFosAAAAALEuPLBT7BGo46zA9hZdi9WPVlQt&co=aHR0cHM6Ly93d3cuYmxvZ2dlci5jb206NDQz&hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=cpmbkc5ebdou"
+    ],
+    "وقت تنفيذ JavaScript": [
+     "https://tcnops.blogspot.com/2026/12/blog-post_28.html?m=1",
+     "Unattributable"
+    ],
+    "عنصر \"سرعة عرض أكبر جزء من المحتوى على الصفحة\"": [
+     null,
+     null
+    ],
+    "استبعاد موارد حظر العرض": [],
+    "الحدّ من محتوى JavaScript غير المستخدَم": [
+     "https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"
+    ],
+    "عرض الصور بتنسيقات الجيل القادم": [
+     "article#post-6454549447712513080 > div#post-body > figure > img",
+     "article#post-6454549447712513080 > div#post-body > figure > img",
+     "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tdx--0fyFlojd0OLwloiINvId4Y9ZtxPwzdqZLJlIu8Z6_nOzz_nPhqlaHZdC3lNDGCR7dVYD64tco1Agb7vW-byhNsxGE2j7EVGU3xY7VgFigV0cFAdNlhya6sBRGM2LfdyR6iyZ__-nSDL8S2CIi-49dreQW3mjAmffWC6oXD4xrFBCCWY-jcr4HuzHeXXtwWgGeKcnP322y7li8zAxQsaHfe1eyvlIf3po5zeD6NL23CbE6TZooaOZ2HhflaBnh7N1f02JkjBlM7syuxB41"
+    ],
+    "ترميز الصور بكفاءة": [
+     "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tdx--0fyFlojd0OLwloiINvId4Y9ZtxPwzdqZLJlIu8Z6_nOzz_nPhqlaHZdC3lNDGCR7dVYD64tco1Agb7vW-byhNsxGE2j7EVGU3xY7VgFigV0cFAdNlhya6sBRGM2LfdyR6iyZ__-nSDL8S2CIi-49dreQW3mjAmffWC6oXD4xrFBCCWY-jcr4HuzHeXXtwWgGeKcnP322y7li8zAxQsaHfe1eyvlIf3po5zeD6NL23CbE6TZooaOZ2HhflaBnh7N1f02JkjBlM7syuxB41"
+    ],
+    "الصور ذات الحجم المناسب": [
+     "article#post-6454549447712513080 > div#post-body > figure > img",
+     "article#post-6454549447712513080 > div#post-body > figure > img"
+    ],
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\"": [
+     null
+    ],
+    "استخدام فترات التخزين المؤقت الفعّالة": [
+     "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tdx--0fyFlojd0OLwloiINvId4Y9ZtxPwzdqZLJlIu8Z6_nOzz_nPhqlaHZdC3lNDGCR7dVYD64tco1Agb7vW-byhNsxGE2j7EVGU3xY7VgFigV0cFAdNlhya6sBRGM2LfdyR6iyZ__-nSDL8S2CIi-49dreQW3mjAmffWC6oXD4xrFBCCWY-jcr4HuzHeXXtwWgGeKcnP322y7li8zAxQsaHfe1eyvlIf3po5zeD6NL23CbE6TZooaOZ2HhflaBnh7N1f02JkjBlM7syuxB41",
+     "https://www.gstatic.com/recaptcha/api2/logo_48.png"
+    ],
+    "إعادة التدفق الإلزامية": [
+     null
+    ],
+    "تحسين عرض الصور": [
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@f149ce056bf2234d121358ecf5eb5e7ef1b554e7/images/articles/ai-threatens-banking-security-how-gangs-exploit-modern-techn-cover.jpg",
+     "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@f149ce056bf2234d121358ecf5eb5e7ef1b554e7/images/articles/ai-threatens-banking-security-how-gangs-exploit-modern-techn-info.jpg"
+    ],
+    "شجرة اعتمادية الشبكة": [
+     null,
+     null,
+     null
+    ]
+   },
+   "failed": [
+    "هذه الصفحة تستخدم ملفات تعريف ارتباط تابعة لجهات خارجية",
+    "تم تسجيل المشاكل في لوحة `Issues` ضِمن \"أدوات مطوري البرامج في Chrome\""
+   ]
+  }
+ }
+}
